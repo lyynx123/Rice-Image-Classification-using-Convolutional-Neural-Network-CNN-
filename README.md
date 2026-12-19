@@ -46,8 +46,16 @@ The model is built using the **Keras Sequential API** with the following layer s
 - **Loss Function:** `categorical_crossentropy`[cite: 2]
 - **Custom Callbacks:** Automatically halts training when training and validation accuracy exceed **96%**[cite: 2].
 - **Final Performance:**
-  - **Training Accuracy:** > 95%[cite: 2]
-  - **Testing Accuracy:** > 95%[cite: 2]
+  - **Training Accuracy:** 98.19% (epoch 3)[cite: 2]
+  - **Validation Accuracy:** 96.41% (epoch 3)[cite: 2]
+  - **Testing Accuracy:** **95.88%** (test loss: 0.1538)[cite: 2]
+  - Exceeds the project target of **> 95%** accuracy.
+
+### Model Export Formats
+The trained model is exported in three deployment-ready formats:
+- **SavedModel:** `saved_model/`
+- **TF-Lite:** `tflite/model.tflite` + `tflite/label.txt`
+- **TensorFlow.js:** `tfjs_model/`
 
 ---
 
